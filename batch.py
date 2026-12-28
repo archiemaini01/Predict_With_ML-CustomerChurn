@@ -29,7 +29,7 @@ HEALTH_URL = "http://localhost:8000/health"
 
 # Columns that exist in the raw customer CSV but are not model features --
 # these get stripped out before building each request payload. This list is
-# intentionally hardcoded (rather than re-deriving it from feature_schema.pkl)
+# intentionally hardcoded (rather than rederiving it from feature_schema.pkl)
 # so batch.py has no import-time dependency on the app package or its
 # pickled artifacts; it only ever talks to the API over HTTP.
 NON_FEATURE_COLUMNS = ["Unnamed: 0", "customerID", "Churn"]
