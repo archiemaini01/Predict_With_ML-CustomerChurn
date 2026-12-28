@@ -36,6 +36,18 @@ except FileNotFoundError as e:
     raise
 
 
+@app.route("/", methods=["GET"])
+def index():
+    return jsonify({
+        "service": "Customer Churn Prediction API",
+        "status": "ok",
+        "endpoints": {
+            "health": "GET /health",
+            "predict": "POST /predict",
+        },
+    }), 200
+
+
 @app.route("/predict", methods=["POST"])
 def predict():
     body = request.get_json(silent=True)
