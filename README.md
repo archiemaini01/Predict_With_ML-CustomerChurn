@@ -31,7 +31,7 @@ customer-churn-api/
 `train_model.py` is included for reproducibility (so `model.pkl` and
 `transformer.pkl` aren't opaque binary files with no source), but it is not
 part of the required run path — `model.pkl` and `transformer.pkl` are already
-trained and committed, so the API works out of the box.
+trained and also committed, so the API works out of the box.
 
 ## Setup
 
